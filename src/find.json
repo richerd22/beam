@@ -1,0 +1,124 @@
+{
+ "name": "The Beam",
+ "titles": {
+  "rules": "Laser show rules by country: FDA variance, FAA, UK, Germany",
+  "stage": "Laser shows on tour: rigs, companies and what they cost",
+  "science": "Lasers in science: LIGO, fusion, the Moon and cold atoms",
+  "next": "Laser quiz and where to dig next",
+  "lasers": "Show lasers explained: argon, DPSS, diode, OPSL",
+  "scanning": "How laser scanners draw: closed loop, 30K, tunnels and fans",
+  "programming": "How laser shows are programmed: ILDA, IDN, timecode",
+  "safety": "Laser show safety: eyes, Class 4 and audience scanning"
+ },
+ "noticed": [
+  [
+   "You can't see the beam until there's smoke",
+   "/basics/#why-can-you-only-see-the-beam-in-fog-or-haze"
+  ],
+  [
+   "Everything is green",
+   "/basics/#why-does-green-look-brightest"
+  ],
+  [
+   "It hit my phone camera",
+   "/safety/#can-a-laser-show-damage-a-phone-or-camera"
+  ],
+  [
+   "They play Pink Floyd at the planetarium",
+   "/planetarium/#where-did-laser-floyd-and-laser-zeppelin-come-from"
+  ],
+  [
+   "There's a beam in the sky",
+   "/now/#is-that-beam-in-the-sky-a-laser-or-a-searchlight"
+  ],
+  [
+   "The beams stay above our heads",
+   "/festivals/#why-do-the-beams-go-over-the-crowd-in-the-us-and-into-it-in-europe"
+  ],
+  [
+   "Someone's aiming a pointer at a plane",
+   "/cases/#is-it-a-crime-to-shine-a-laser-at-a-plane"
+  ],
+  [
+   "My pointer says 5 mW",
+   "/regulation/#why-can-t-a-laser-pointer-be-stronger-than-5-mw"
+  ],
+  [
+   "He's playing a harp made of light",
+   "/scanning/#how-does-a-laser-harp-work"
+  ],
+  [
+   "The letters are flickering",
+   "/scanning/#why-do-complicated-laser-graphics-flicker"
+  ],
+  [
+   "The observatory fires a laser at the sky",
+   "/science/#why-do-observatories-shine-yellow-lasers-into-the-sky"
+  ],
+  [
+   "Did a turkey really start LASIK?",
+   "/medicine/#how-did-an-ibm-lab-and-a-thanksgiving-turkey-lead-to-eye-surgery"
+  ]
+ ],
+ "headings": {
+  "festivals": {
+   "what-isn-t-public": "What don't festival laser crews make public?",
+   "which-companies-and-designers-keep-turning-up": "Which laser companies and designers keep turning up?"
+  },
+  "industry": {
+   "what-have-regulators-found": "What have regulators found wrong with desktop laser engravers?"
+  },
+  "safety": {
+   "how-far-away-is-far-enough": "How far away is far enough from a show laser?",
+   "who-is-responsible-on-site": "Who is responsible for laser safety on site?"
+  },
+  "regulation": {
+   "do-pointer-bans-work": "Do laser pointer bans work?"
+  },
+  "now": {
+   "what-is-coming-next": "What is coming next for laser shows?"
+  }
+ },
+ "also": {
+  "safety": {
+   "can-a-laser-show-damage-a-phone-or-camera": "phone sensor burned pixel camera"
+  },
+  "scanning": {
+   "what-are-tunnels-fans-and-liquid-sky": "sheet cone wave ceiling"
+  }
+ },
+ "nextdoor": {
+  "basics": [
+   {
+    "at": "why-can-you-only-see-the-beam-in-fog-or-haze",
+    "name": "The Fog",
+    "url": "https://fog.cold.fyi/basics/#why-can-t-you-see-a-light-beam-without-haze",
+    "text": "Why can't you see a light beam without haze?"
+   }
+  ],
+  "safety": [
+   {
+    "at": "can-a-laser-show-damage-a-phone-or-camera",
+    "name": "The Mirror Ball",
+    "url": "https://mirrorball.cold.fyi/light/#is-it-safe-to-point-a-laser-at-a-mirror-ball",
+    "text": "Is it safe to point a laser at a mirror ball?"
+   }
+  ],
+  "planetarium": [
+   {
+    "at": "where-did-laser-floyd-and-laser-zeppelin-come-from",
+    "name": "The Screen",
+    "url": "https://screen.cold.fyi/lightshow/#who-did-the-light-shows-at-ufo-and-for-pink-floyd",
+    "text": "Who did the light shows at UFO and for Pink Floyd?"
+   }
+  ],
+  "now": [
+   {
+    "at": "are-laser-shows-replacing-fireworks",
+    "name": "The Finale",
+    "url": "https://finale.cold.fyi/replacements/#can-lasers-replace-fireworks",
+    "text": "Can lasers replace fireworks?"
+   }
+  ]
+ }
+}
