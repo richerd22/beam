@@ -1,0 +1,3 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .readmeta .tn{color:#06763b}}:root[data-theme="light"] .readmeta .tn{color:#06763b}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) sup a{color:#06763b}}:root[data-theme="light"] sup a{color:#06763b}
